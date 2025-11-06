@@ -1,0 +1,13 @@
+numpy
+scipy
+torch>=1.13
+torchvision
+nibabel
+scikit-image
+opencv-python
+matplotlib
+ros2-humble
+moveit2
+rospy2
+gazebo
+pymap3d
